@@ -5,6 +5,9 @@ edit_uri: ""
 
 theme:
   name: material
+  custom_dir: overrides
+  icon:
+    repo: fontawesome/brands/github
   logo: assets/img/logo.png
   favicon: assets/img/logo.png
   features:
@@ -22,6 +25,7 @@ theme:
       toggle: { icon: material/weather-sunny, name: Switch to light mode }
 
 extra_css: [assets/extra.css]
+extra_javascript: [assets/repo-stats.js]
 
 markdown_extensions:
   - admonition
