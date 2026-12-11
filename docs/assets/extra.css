@@ -4,3 +4,58 @@
 .hero h1 { margin: .5rem auto; max-width: 30ch; }
 .hero-logo { width: 120px; }
 .md-typeset table:not([class]) img { max-height: 28rem; width: auto; }
+
+/* Header: two stacked repo links */
+.fs-repos { display: flex; flex-direction: column; justify-content: center; gap: .1rem; }
+.fs-repo { display: flex; align-items: center; height: 1rem; }
+.fs-repo .md-source__icon { height: 1rem; width: 1.2rem; }
+.fs-repo .md-source__icon svg { height: .9rem; width: .9rem; margin: 0; }
+.fs-repo .md-source__repository { margin-left: .2rem; max-width: none; line-height: 1; }
+.fs-facts { opacity: .75; }
+
+/* Signpost palette (from the Android app's "Signpost" theme):
+   true black / white with bold blue, green, yellow and red. */
+:root > * {
+  --md-primary-fg-color: #0047cc;
+  --md-primary-fg-color--light: #4da6ff;
+  --md-primary-fg-color--dark: #00338f;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #007a33;
+  --md-accent-fg-color--transparent: #007a331a;
+  --md-accent-bg-color: #ffffff;
+  --md-default-fg-color: #000000de;
+  --md-default-bg-color: #ffffff;
+  --md-code-bg-color: #f0f0f0;
+  --md-typeset-a-color: #0047cc;
+}
+[data-md-color-scheme="slate"] {
+  --md-hue: 0deg;
+  --md-primary-fg-color: #000000;
+  --md-primary-fg-color--light: #4da6ff;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #00e676;
+  --md-accent-fg-color--transparent: #00e6761a;
+  --md-accent-bg-color: #000000;
+  --md-default-fg-color: #ffffff;
+  --md-default-fg-color--light: #d4d4d4;
+  --md-default-bg-color: #000000;
+  --md-default-bg-color--light: #161616;
+  --md-code-bg-color: #161616;
+  --md-code-fg-color: #ffffff;
+  --md-typeset-color: #ffffff;
+  --md-typeset-a-color: #4da6ff;
+  --md-footer-bg-color: #000000;
+  --md-footer-bg-color--dark: #000000;
+}
+/* Signpost's four signals as accents */
+.md-typeset .grid.cards > ul > li:nth-child(4n+1) { border-top: 3px solid #e00000; }
+.md-typeset .grid.cards > ul > li:nth-child(4n+2) { border-top: 3px solid #ffd600; }
+.md-typeset .grid.cards > ul > li:nth-child(4n+3) { border-top: 3px solid #009c4e; }
+.md-typeset .grid.cards > ul > li:nth-child(4n+4) { border-top: 3px solid #0047cc; }
+[data-md-color-scheme="slate"] .md-header { border-bottom: 1px solid #8c8c8c; }
+[data-md-color-scheme="slate"] .md-typeset .md-button { color: #4da6ff; border-color: #4da6ff; }
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary { background-color: #4da6ff; border-color: #4da6ff; color: #000; }
+[data-md-color-scheme="slate"] .md-typeset .md-button:hover { background-color: #ffe500; border-color: #ffe500; color: #000; }
+.hero-logo { border-radius: 1rem; }

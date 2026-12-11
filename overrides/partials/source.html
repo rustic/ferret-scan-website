@@ -1,0 +1,10 @@
+{#- Two stacked repo links in the header; stars and forks filled in by assets/repo-stats.js -#}
+{% set icon = config.theme.icon.repo or "fontawesome/brands/git-alt" %}
+<div class="fs-repos">
+  {% for slug, label in [("awslabs/ferret-scan", "Ferret Scan"), ("awslabs/ferret-scan-mobile", "Ferret Scan Mobile")] %}
+  <a href="https://github.com/{{ slug }}" title="{{ lang.t('source.link.title') }}" class="md-source fs-repo" data-fs-repo="{{ slug }}">
+    <div class="md-source__icon md-icon">{% include ".icons/" ~ icon ~ ".svg" %}</div>
+    <div class="md-source__repository">{{ label }}<span class="fs-facts"></span></div>
+  </a>
+  {% endfor %}
+</div>

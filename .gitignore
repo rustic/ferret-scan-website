@@ -1,3 +1,5 @@
 .cache/
 site/
 .venv/
+node_modules/
+.wrangler/
