@@ -1,0 +1,8 @@
+{
+  "name": "ferret-scan-website",
+  "private": true,
+  "description": "Pins Wrangler for Cloudflare Workers Builds; the site itself is built with MkDocs.",
+  "devDependencies": {
+    "wrangler": "4.158.0"
+  }
+}
